@@ -4,6 +4,7 @@ Experimental, unofficial Morphe patch that removes ads in Amazon's YouTube app f
 
 - App: com.amazon.firetv.youtube, tested on 25.50.r1.v197.0 only
 - Add to Morphe Manager: https://github.com/imursatyam/firetv-youtube-patches
+- [**Add to Morphe**](https://morphe.software/add-source?github=imursatyam/firetv-youtube-patches)
 
 ## How it works
 A small filter inside the app decrypts www.youtube.com traffic on the TV, including your signed-in requests,
