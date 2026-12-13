@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-13T14:18:32",
+  "description": "## 1.0.0-dev.1 (2026-12-13)\n\n### ✨ New Features\n\n* add Fire TV YouTube ad removal patch ([b1d7030](https://github.com/imursatyam/firetv-youtube-patches/commit/b1d7030361d51b29ec25309e0720af2f76e3f2c2))",
+  "download_url": "https://github.com/imursatyam/firetv-youtube-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0-dev.1"
 }
