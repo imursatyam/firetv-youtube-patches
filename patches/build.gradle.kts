@@ -17,7 +17,7 @@ patches {
     about {
         name = "Fire TV YouTube Patches"
         description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
+        source = "git@github.com:imursatyam/firetv-youtube-patches.git"
         author = "imursatyam"
         contact = "na"
         website = "na"
