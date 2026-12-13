@@ -31,6 +31,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 #### A list of your patches will automatically be shown here after your first patches release is created.
 
 &nbsp;
+📦 Youtube for Fire TV Ads and Sponsor Block
 AI Generated Patches
 ## 📜 License
  Patches are licensed under the [GNU General Public License v3.0](LICENSE)
